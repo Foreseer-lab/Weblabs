@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Weblabs</title>
+  <meta name="description" content="Weblabs — experiments on the web." />
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #0b0d10;
+      --fg: #e7ebf0;
+      --muted: #9aa4b2;
+      --accent: #6ea8fe;
+      --card: #14181d;
+      --border: #232a33;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #ffffff;
+        --fg: #0b0d10;
+        --muted: #5b6470;
+        --accent: #2b5fd9;
+        --card: #f6f8fa;
+        --border: #e5e9ef;
+      }
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--fg);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 96px 24px 64px;
+    }
+    .eyebrow {
+      color: var(--accent);
+      font-weight: 600;
+      font-size: 0.85rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+    h1 {
+      font-size: clamp(2.25rem, 6vw, 3.5rem);
+      line-height: 1.1;
+      margin: 8px 0 20px;
+      letter-spacing: -0.02em;
+    }
+    p.lede {
+      font-size: 1.15rem;
+      color: var(--muted);
+      margin: 0 0 48px;
+    }
+    ul.experiments {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: grid;
+      gap: 12px;
+    }
+    ul.experiments li {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px 20px;
+    }
+    ul.experiments h3 {
+      margin: 0 0 4px;
+      font-size: 1rem;
+    }
+    ul.experiments p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+    footer {
+      margin-top: 64px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="eyebrow">Weblabs</div>
+    <h1>Small experiments on the web.</h1>
+    <p class="lede">A workshop for prototypes, demos, and one-off ideas.</p>
+
+    <ul class="experiments">
+      <li>
+        <h3>Nothing here yet</h3>
+        <p>First experiment coming soon.</p>
+      </li>
+    </ul>
+
+    <footer>
+      <p>Built with plain HTML. Hosted on GitHub Pages.</p>
+    </footer>
+  </main>
+</body>
+</html>
